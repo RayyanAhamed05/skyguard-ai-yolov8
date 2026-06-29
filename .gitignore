@@ -1,0 +1,19 @@
+# VS Code
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+
+# YOLO Dataset
+dataset/
+
+# Training Results
+runs/
+
+# Model Weights
+*.pt
+*.pth
+
+# Cache files
+*.cache
